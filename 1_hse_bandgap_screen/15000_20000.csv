@@ -1,0 +1,50 @@
+bulk_index,Composition,MaterialId,Reduced Formula,Elements,Bandgap,Crystal System,predict_PBE,predict_HSE
+28446,Hg3Mg1Nd15Pr1Pt4,12efee6ffa,PrNd15MgHg3Pt4,"['Mg', 'Pr', 'Nd', 'Pt', 'Hg']",0.0013,monoclinic,-0.021,-0.019
+28450.0,Be1Hf3Te2Zr3,12f0e48ff9,Hf3Zr3BeTe2,"['Be', 'Zr', 'Te', 'Hf']",0.0053,hexagonal,-0.018,-0.017
+28451.0,Cd4In1Yb5,12f132d202,Yb5Cd4In,"['Cd', 'In', 'Yb']",0.0025,tetragonal,-0.003,0.004
+28453.0,Er3In4Ir3Ru1Tm13,12f1c95666,Er3Tm13In4Ir3Ru,"['Ru', 'In', 'Er', 'Tm', 'Ir']",0.0014,monoclinic,-0.004,-0.005
+28454.0,Al4Ga3H3Ni16Zr6,12f25e21df,Zr6Al4Ga3Ni16H3,"['H', 'Al', 'Ni', 'Ga', 'Zr']",0.0028,monoclinic,-0.005,-0.001
+28457.0,C1Co2Ga2Tb2,12f2f65496,Tb2Ga2Co2C,"['C', 'Co', 'Ga', 'Tb']",0.0044,monoclinic,-0.02,-0.014
+28458.0,Hf3Mo2Pd1Si3,12f31647b8,Hf3Si3Mo2Pd,"['Si', 'Mo', 'Pd', 'Hf']",0.0107,orthorhombic,-0.012,-0.013
+28459.0,Mg2Pd1Si2Tb3Zn1,12f38d0f1a,Tb3Mg2ZnSi2Pd,"['Mg', 'Si', 'Zn', 'Pd', 'Tb']",0.0055,orthorhombic,-0.025,-0.024
+28460.0,Al18Ho1Ir6Tm2Y1,12f3a73c92,YHoTm2(Al3Ir)6,"['Al', 'Y', 'Ho', 'Tm', 'Ir']",0.0022,monoclinic,-0.0,-0.002
+28462.0,B12Dy1Ho7Re13,12f3c46e24,DyHo7Re13B12,"['B', 'Dy', 'Ho', 'Re']",0.0029,trigonal,-0.004,-0.002
+28463.0,Lu1Pt2Ru1Sn3Tm2,12f4302d5b,Tm2LuSn3RuPt2,"['Ru', 'Sn', 'Tm', 'Lu', 'Pt']",0.0036,orthorhombic,0.002,0.003
+28464.0,Ca1Ir1O6Rb2,12f4371f88,Rb2CaIrO6,"['O', 'Ca', 'Rb', 'Ir']",0.0017,cubic,0.005,0.303
+28466.0,In2Sb2Sn2Y10,12f49504ff,Y5InSnSb,"['Y', 'In', 'Sn', 'Sb']",0.0055,orthorhombic,-0.016,-0.015
+28467.0,Ca12Ir5Pd3Si8,12f4c8eb4b,Ca12Si8Ir5Pd3,"['Si', 'Ca', 'Pd', 'Ir']",0.0142,triclinic,0.002,0.006
+28468.0,O14Pr3Pt4Zn1,12f4cb80a3,Pr3Zn(Pt2O7)2,"['O', 'Zn', 'Pr', 'Pt']",0.0048,trigonal,1.317,2.086
+28471.0,Ca1Mg1Nd1Pd20Si6,12f541ef25,CaNdMg(Si3Pd10)2,"['Mg', 'Si', 'Ca', 'Pd', 'Nd']",0.0088,cubic,-0.005,-0.007
+28473.0,Ga1Ho3In3Ru2,12f580f879,Ho3In3GaRu2,"['Ga', 'Ru', 'In', 'Ho']",0.0025,hexagonal,-0.008,-0.01
+28476.0,Ho2Lu12Sn16Tb6,12f60175e5,Tb3Ho(Lu3Sn4)2,"['Sn', 'Tb', 'Ho', 'Lu']",0.0128,monoclinic,-0.012,-0.01
+28480.0,Cd4Pt2Ru2Tb10Y6,12f67451c6,Tb5Y3Cd2RuPt,"['Y', 'Ru', 'Cd', 'Tb', 'Pt']",0.0011,orthorhombic,-0.03,-0.03
+28481.0,Er1P12Ru19Tm2Y2,12f6ec5ef8,Y2ErTm2P12Ru19,"['P', 'Y', 'Ru', 'Er', 'Tm']",0.0018,orthorhombic,-0.001,0.008
+28482.0,As5Cu4Hf20P7,12f7508fab,Hf20Cu4As5P7,"['P', 'Cu', 'As', 'Hf']",0.0003,monoclinic,-0.01,-0.011
+28484.0,Eu3Hg1Mg3Pb2,12f80f797a,Eu3Mg3HgPb2,"['Mg', 'Eu', 'Hg', 'Pb']",0.0012,hexagonal,-0.002,0.002
+28485.0,As3Ce4H4Ni4P1,12f8226f97,Ce4Ni4As3PH4,"['H', 'P', 'Ni', 'As', 'Ce']",0.0011,monoclinic,-0.01,0.085
+28486.0,Dy8Pd24Si1,12f822c702,Dy8SiPd24,"['Si', 'Pd', 'Dy']",0.0013,cubic,-0.027,-0.03
+28488.0,Ga6Ho8Os2Sc8,12f840435b,Ho4Sc4Ga3Os,"['Sc', 'Ga', 'Ho', 'Os']",0.0016,hexagonal,-0.029,-0.028
+28490.0,Er6Ge9Sc12Si7Tb2,12f87babe4,Tb2Er6Sc12Si7Ge9,"['Si', 'Sc', 'Ge', 'Tb', 'Er']",0.0009,triclinic,-0.021,-0.02
+28493.0,Li4Nd2Pb4Tm1,12f8f75cac,Li4Nd2TmPb4,"['Li', 'Nd', 'Tm', 'Pb']",0.008,orthorhombic,-0.008,-0.012
+28496.0,Nd2O12Pd2Pr3,12f9e68355,Pr3Nd2(PdO6)2,"['O', 'Pd', 'Pr', 'Nd']",0.0034,monoclinic,0.118,0.396
+28501.0,Cu1Mg3Sn2Tb3,12fb9fbeb3,Tb3Mg3CuSn2,"['Mg', 'Cu', 'Sn', 'Tb']",0.0027,hexagonal,-0.003,-0.004
+28505.0,Dy1Re8Si4Zr1,12fc3e2d5c,DyZr(Re2Si)4,"['Si', 'Zr', 'Dy', 'Re']",0.001,orthorhombic,-0.02,-0.017
+28507.0,Mo12Si16Sm1Tm7,12fc607ce5,SmTm7(Si4Mo3)4,"['Si', 'Mo', 'Sm', 'Tm']",0.0068,triclinic,-0.012,-0.01
+28511.0,Al5Ga1Ta2,12fde3e584,Ta2Al5Ga,"['Al', 'Ga', 'Ta']",0.0212,tetragonal,-0.024,-0.018
+28512.0,Dy4Hg1Pb2Pt3,12fe14ae71,Dy4HgPt3Pb2,"['Dy', 'Pt', 'Hg', 'Pb']",0.0032,orthorhombic,0.005,-0.0
+28513.0,Cd4Ce1Pt4Y3,12fe184afe,CeY3(CdPt)4,"['Y', 'Cd', 'Ce', 'Pt']",0.0011,monoclinic,-0.009,-0.008
+28514.0,Rh4Si6Tm6,12fe224d9f,Tm3Si3Rh2,"['Si', 'Rh', 'Tm']",0.0099,orthorhombic,-0.031,-0.026
+28516.0,Co1Ir2Mn5,12fe7329a6,Mn5CoIr2,"['Mn', 'Co', 'Ir']",0.0013,orthorhombic,-0.002,0.001
+28517.0,Cd4Dy4Ho6Ir4Pr6,12fe9aa88f,Pr3Dy2Ho3(CdIr)2,"['Cd', 'Pr', 'Dy', 'Ho', 'Ir']",0.0009,cubic,-0.021,-0.021
+28519.0,Al15Mn1Pt6Ti8,12febc97f9,Ti8Mn(Al5Pt2)3,"['Al', 'Ti', 'Mn', 'Pt']",0.002,orthorhombic,-0.008,-0.005
+28521.0,Er1Ga4Ho5Si6,12ff3b8281,Ho5Er(Ga2Si3)2,"['Si', 'Ga', 'Ho', 'Er']",0.0068,orthorhombic,-0.007,-0.01
+28524.0,Co2Dy1Er8Ga6Tm7,12ffac2d32,DyEr8Tm7(Ga3Co)2,"['Co', 'Ga', 'Dy', 'Er', 'Tm']",0.0255,trigonal,-0.028,-0.03
+28525.0,Br1Ho1Nd19Si15,13000b853b,Nd19HoSi15Br,"['Si', 'Br', 'Nd', 'Ho']",0.002,triclinic,-0.017,-0.02
+28526.0,B4Mo3Ru10Tm3,130025eb6b,Tm3B4Mo3Ru10,"['B', 'Mo', 'Ru', 'Tm']",0.0021,orthorhombic,-0.005,-0.002
+28527.0,Co4Dy3Er1Ga18Pt2,1300726899,Dy3ErGa18(Co2Pt)2,"['Co', 'Ga', 'Dy', 'Er', 'Pt']",0.0212,monoclinic,0.002,0.001
+28528.0,Cu1In3Pd2Tm3,1300afa77a,Tm3In3CuPd2,"['Cu', 'Pd', 'In', 'Tm']",0.0109,hexagonal,-0.012,-0.016
+28529.0,C8Cl12Er3Tb13,1300b23854,Tb13Er3(C2Cl3)4,"['C', 'Cl', 'Tb', 'Er']",0.0133,monoclinic,0.017,0.015
+28531.0,C6Eu4Li2O2,130111368b,LiEu2C3O,"['Li', 'C', 'O', 'Eu']",0.0004,tetragonal,0.006,0.012
+28532.0,Al12Ir1Rh6Sc6Ti4,130134071a,Sc6Ti4Al12IrRh6,"['Al', 'Sc', 'Ti', 'Rh', 'Ir']",0.006,cubic,-0.006,-0.003
+28535.0,Ce3Hg2Pt4Sm1,1301a521fb,Ce3Sm(HgPt2)2,"['Ce', 'Sm', 'Pt', 'Hg']",0.0013,orthorhombic,-0.025,-0.021
+28536.0,Er3Hg4In4Pd4Y7,1301bc099d,Y7Er3In4(HgPd)4,"['Y', 'Pd', 'In', 'Er', 'Hg']",0.0041,monoclinic,-0.005,-0.007
